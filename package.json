@@ -1,0 +1,31 @@
+{
+  "name": "toolshare",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.11"
+  },
+  "scripts": {
+    "dev": "node --experimental-sqlite server/index.mjs --dev",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --experimental-sqlite server/index.mjs",
+    "preview": "npm start --",
+    "test": "node --experimental-sqlite --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "express": "^5.3.0",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}
